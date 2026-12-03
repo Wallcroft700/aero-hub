@@ -1,7 +1,178 @@
-{
-  "site_code": "AERO-HUB authored UI; source provided for project maintenance",
-  "diagrams": "AERO-HUB original concept diagrams, CC BY 4.0",
-  "game_assets": "39 review-only resources excluded",
-  "pack": "Unofficial fan guide; no FTB affiliation",
-  "downloads": "No patches, JARs or source pack archives included"
-}
+[
+  {
+    "asset_id": "diagram-water",
+    "file": "assets/f013edcd8b20f6c7c09e.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "f013edcd8b20f6c7c09e347d779152ecab4f0a9890935447554046cba9326865",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-resource-paths",
+    "file": "assets/56dbdfee36f034c4bf60.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "56dbdfee36f034c4bf60f75a1b62b1629e089a81e52316b84b63a714c26d36fd",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-sifting",
+    "file": "assets/c05b487e695f9dd85a05.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "c05b487e695f9dd85a05821b301d6a8d67e942467e7d76372610b7e8f584fb11",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-pipez",
+    "file": "assets/2b102c17d8aa761fdb7d.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "2b102c17d8aa761fdb7db354808ecd9bcdd890601e6cdaea7b559c8b08bbbe04",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-power",
+    "file": "assets/247a719c64ff1e0e9c06.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "247a719c64ff1e0e9c06ea8cace2a3bfd5e950ba44befe557e39165633f2fbd6",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-ae2",
+    "file": "assets/8c1bfaae8cf76ad8f0ab.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "8c1bfaae8cf76ad8f0abfa5ac4c24e5db8a980f3e172ce887ee28bc0e6099cf3",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-airship",
+    "file": "assets/4e9a0fb12ca3ba37cc99.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "4e9a0fb12ca3ba37cc9903ffc0b7ac52ee806cd7d788a7c44a54e3b28ebac657",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-permissions",
+    "file": "assets/fc0a2d1a169acc8d9204.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "fc0a2d1a169acc8d920459022768afd318decab99baea101ba35c05fada1184e",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-first-airship",
+    "file": "assets/3cfffb5ce7ac3d3122f4.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "3cfffb5ce7ac3d3122f44498c36cf47737580e3a0a7eaf44adcaf4305b6a379b",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-airship-journey",
+    "file": "assets/83f4d2fb804ccd3aec3c.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "83f4d2fb804ccd3aec3cb132a4090d39bb3cbd95958b336255e5d521d6c6a2df",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "diagram-rpm-branching",
+    "file": "assets/3fcfa3b79bac7c8e4602.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "3fcfa3b79bac7c8e46021e85f753d2269b98ca212827df5ba109b4cab5644f07",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "render-ae2-certus_quartz_crystal",
+    "file": "assets/4f7c30a7508cf3976620.png",
+    "type": "FLAT_ITEM",
+    "public_allowed": true,
+    "sha256": "4f7c30a7508cf3976620b7888d312f15dab4ee17873fa5ee251c49b2c8292231",
+    "author": "Ridanisaurus Rid (2020); AlgorithmX2 et al (2013–2020)",
+    "license": "CC BY-NC-SA3.0",
+    "source": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "render-ae2-fluix_crystal",
+    "file": "assets/2e360bf8266d45b45dc7.png",
+    "type": "FLAT_ITEM",
+    "public_allowed": true,
+    "sha256": "2e360bf8266d45b45dc7dec16e994a3d76ce67a0149efe73f204e863489118ad",
+    "author": "Ridanisaurus Rid (2020); AlgorithmX2 et al (2013–2020)",
+    "license": "CC BY-NC-SA3.0",
+    "source": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "render-ae2-charged_certus_quartz_crystal",
+    "file": "assets/d06076b5001159a6d1e8.png",
+    "type": "FLAT_ITEM",
+    "public_allowed": true,
+    "sha256": "d06076b5001159a6d1e8a4a14a74b90c2339edc777b453eed7b629c933a637fc",
+    "author": "Ridanisaurus Rid (2020); AlgorithmX2 et al (2013–2020)",
+    "license": "CC BY-NC-SA3.0",
+    "source": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "render-ae2-item_storage_cell_1k",
+    "file": "assets/5e0f455f26399b06aaf2.png",
+    "type": "FLAT_ITEM",
+    "public_allowed": true,
+    "sha256": "5e0f455f26399b06aaf2005cd8673c46b30e6fa23e2532fa8bdd4cd856bf91a8",
+    "author": "Ridanisaurus Rid (2020); AlgorithmX2 et al (2013–2020)",
+    "license": "CC BY-NC-SA3.0",
+    "source": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "note": "기존 승인 상태 유지"
+  },
+  {
+    "asset_id": "iso-airship-coordinate",
+    "file": "assets/9e9da8a1cfa977f677ef.svg",
+    "type": "original_concept_diagram",
+    "public_allowed": true,
+    "sha256": "9e9da8a1cfa977f677efc073805c4ad21df6d47ecd99f7b326bbe889f3314956",
+    "author": "AERO-HUB 자체 제작",
+    "license": "독자 제작 개념도 · 이번 프로젝트용",
+    "source": null,
+    "note": "기존 승인 상태 유지"
+  }
+]

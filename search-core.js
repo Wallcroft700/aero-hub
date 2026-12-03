@@ -5,7 +5,7 @@
  const visibleDocuments=(all,level=0)=>all.filter(d=>allowed(d,level)&&d.tier!==4);
  function rank(d,query){
   const q=normalized(query);if(!q)return 1;
-  const groups=[[d.entity_names||[],1000],[[d.title,d.en],950],[[d.id,...(d.items||[]),...(d.mods||[])],900],[d.aliases||[],800],[d.keywords||[],700]];
+  const groups=[[d.entity_names||[],1000],[[d.display_title,d.title,d.en],950],[[d.id,...(d.items||[]),...(d.mods||[])],900],[[...(d.aliases||[]),...(d.integration_aliases||[])],800],[d.keywords||[],700]];
   let best=0;
   for(const [values,weight] of groups)for(const v of values){const n=normalized(v);if(n===q)best=Math.max(best,weight);else if(n.includes(q))best=Math.max(best,weight-250)}
   if(normalized(d.body_text).includes(q))best=Math.max(best,150);
@@ -15,7 +15,7 @@
   return best;
  }
  function searchDocs(all,query,level,filter={}){
-  return visibleDocuments(all,level).filter(d=>Object.entries(filter).every(([k,v])=>!v||(Array.isArray(d[k])?d[k].includes(v):String(d[k])===v))).map(d=>({d,score:rank(d,query)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.d.title.localeCompare(b.d.title,'ko')).map(x=>x.d);
+  return visibleDocuments(all,level).filter(d=>Object.entries(filter).every(([k,v])=>!v||(Array.isArray(d[k])?d[k].includes(v):String(d[k])===v))).map(d=>({d,score:rank(d,query)+(rank(d,query)>0&&d.content_role==='PRACTICAL'?35:0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.d.title.localeCompare(b.d.title,'ko')).map(x=>x.d);
  }
  const api={normalized,allowed,visibleDocuments,rank,searchDocs};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AERO_SEARCH=api;
